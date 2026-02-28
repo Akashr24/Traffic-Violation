@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+opencv-python
+ultralytics
+easyocr
+torch
+numpy
+pandas
+scikit-learn
+tensorflow
+langchain
+faiss-cpu
+sentence-transformers
+transformers
+pydantic
+sqlalchemy
